@@ -1,0 +1,6 @@
+{
+  "name": "knowledge-cards-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": { "unpdf": "2.2.1" }
+}
